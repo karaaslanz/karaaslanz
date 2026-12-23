@@ -1,25 +1,33 @@
 # Ömer Karaaslan
 
-**Founder of [Karaaslan Labs](https://karaaslanlabs.com) · Co-maintainer of [pi-commandcode-provider](https://github.com/patlux/pi-commandcode-provider) · Maintainer of [Markdown Reader](https://github.com/petertzy/markdown-reader) · Collaborator on [opencode-mem](https://github.com/tickernelz/opencode-mem)**
+**Founder of [Karaaslan Labs](https://karaaslanlabs.com) | Industrial Electrical Systems | AI & Automation | Open Source**
 
-I build products, software systems, and technology ventures through Karaaslan Labs. My work spans software engineering, AI, automation, research, integrations, reliability, CI, and production debugging.
+I combine industrial electrical field experience with applied AI, automation and open-source engineering. Through Karaaslan Labs, I explore practical technologies for industrial data analysis, workflow automation and AI-powered tools.
 
-Alongside company work, I maintain and contribute to open-source developer tooling. I prefer focused changes, clear ownership, and regression-backed fixes over broad rewrites.
+[Laboratory](https://karaaslanlabs.com) · [GitHub organization](https://github.com/karaaslanlabs) · [Contact](mailto:contact@karaaslanlabs.com)
 
-## Current work
+## Current focus
 
-- **[Karaaslan Labs](https://karaaslanlabs.com)** — products, software systems, and new technology ventures.
-- **GüvenCheck** — a Türkiye-first personal digital trust, decision-support, and protection product currently developed privately within Karaaslan Labs.
-- **[KL Security Key](https://github.com/karaaslanlabs/kl-security-key)** — experimental FIDO2/WebAuthn authenticator engineering on RP2040, including attestation and Windows/Entra interoperability work.
-- **[pi-commandcode-provider](https://github.com/patlux/pi-commandcode-provider)** — co-maintainer; issue triage, PR review/merge, compatibility work, and releases.
-- **[Markdown Reader](https://github.com/petertzy/markdown-reader)** — maintainer; issue triage, PR review, CI/reliability, and day-to-day maintenance.
-- **[opencode-mem](https://github.com/tickernelz/opencode-mem)** — repository collaborator; memory-tooling and reliability work following an upstream merged contribution.
+- **KL Commander:** privately developed modular AI and automation platform; industrial integration remains a research objective.
+- **Industrial technology:** electrical systems, automation, energy and production data analysis.
+- **Open source:** focused contributions, maintenance, reliability and verifiable engineering.
 
-Public GitHub activity focuses on open engineering, open-source maintenance, and selected company surfaces. Proprietary product development is not mirrored here by default.
+## Open-source roles
 
-## Open source
+| Project | Role documented in my contribution portfolio |
+| --- | --- |
+| [pi-commandcode-provider](https://github.com/patlux/pi-commandcode-provider) | Co-maintainer |
+| [Markdown Reader](https://github.com/petertzy/markdown-reader) | Maintainer |
+| [opencode-mem](https://github.com/tickernelz/opencode-mem) | Collaborator |
 
-Recent work also includes contributions and reviews across **OpenAI Agents Python**, **tensorflow-onnx**, **caarlos0/env**, **agent-deck** and **Shep** with a recurring focus on compatibility, lifecycle correctness, test coverage, and maintainability.
+## Previous research
+
+- [KL Security Key](https://github.com/karaaslanlabs/kl-security-key): experimental RP2040 FIDO2/WebAuthn engineering.
+- GüvenCheck: earlier private digital trust and decision-support research.
+
+## Contribution portfolio
+
+Selected historical evidence is preserved below. Project roles and PR statuses reflect the documented work at the time, not a claim of current upstream authority.
 
 ## Selected open-source evidence
 
@@ -47,8 +55,7 @@ These are **proposed changes in my own forks**, prepared for the original PR aut
 
 My goal is to earn deeper upstream responsibility through precise technical work, useful reviews, verifiable tests, and long-term collaboration.
 
+
 ## Contact
 
-Open to selected technical collaborations through Karaaslan Labs.
-
-📩 **[contact@karaaslanlabs.com](mailto:contact@karaaslanlabs.com)** · 🌐 **[karaaslanlabs.com](https://karaaslanlabs.com)**
+[contact@karaaslanlabs.com](mailto:contact@karaaslanlabs.com) | [karaaslanlabs.com](https://karaaslanlabs.com)
